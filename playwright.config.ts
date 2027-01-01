@@ -6,7 +6,7 @@ export default defineConfig({
 
   use: {
     channel: 'chrome',
-    headless: false,
+    headless: true,
     viewport: null,
 
     launchOptions: {
